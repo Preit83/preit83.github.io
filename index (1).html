@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Preit83 – German Kick Streamer</title>
+<meta name="description" content="Preit83 is a German Kick streamer making English-language content. Find all official links: Kick, YouTube, TikTok, Instagram and X.">
+<meta property="og:title" content="Preit83 – German Kick Streamer">
+<meta property="og:image" content="https://preit83.github.io/preit83.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Preit83","alternateName":"Preit83","url":"https://preit83.github.io","image":"https://preit83.github.io/preit83.jpg","jobTitle":"Streamer","description":"German Kick streamer making English-language content.","sameAs":["https://kick.com/preit83","https://www.youtube.com/@Preit83","https://www.tiktok.com/@preit83","https://www.instagram.com/preit83","https://x.com/Preit83"]}
+</script>
+<style>
+:root{--bg:#ecebf5;--ink:#15172b;--muted:#5a5d78;--card:#ffffff;--line:#d3d2e4;--kick:#53fc18;--kick-ink:#0b1a03;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14162b;--ink:#f1f0fa;--muted:#a3a6c4;--card:#1e2140;--line:#2f3359}}
+:root[data-theme="dark"]{--bg:#14162b;--ink:#f1f0fa;--muted:#a3a6c4;--card:#1e2140;--line:#2f3359}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+main{max-width:30rem;margin:0 auto;padding:3rem 1.25rem 3rem}
+.avatar{width:6.5rem;height:6.5rem;border-radius:50%;object-fit:cover;display:block;margin:0 0 1.25rem;border:3px solid var(--kick)}
+h1{font-size:3rem;line-height:1;margin:0 0 .5rem;font-weight:800;letter-spacing:-.03em}
+.sub{margin:0 0 2.25rem;color:var(--muted);font-size:1.05rem}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+a.link{display:block;padding:1rem 1.15rem;background:var(--card);border:1px solid var(--line);border-radius:.9rem;color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}
+a.link:hover{border-color:var(--ink);transform:translateY(-2px)}
+a.link:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+a.link strong{display:block;font-size:1.15rem;font-weight:700}
+a.link span{color:var(--muted);font-size:.95rem}
+a.kick{background:var(--kick);border-color:var(--kick);color:var(--kick-ink)}
+a.kick span{color:var(--kick-ink)}
+a.kick:hover{border-color:var(--kick-ink)}
+.video-title{font-size:1.15rem;font-weight:700;margin:2rem 0 .75rem}
+.video{width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:.9rem;overflow:hidden;background:var(--card)}
+.video iframe{width:100%;height:100%;border:0;display:block}
+footer{margin-top:2.5rem;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){a.link{transition:none}a.link:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+<img class="avatar" src="preit83.jpg" width="160" height="160" alt="Preit83, German Kick streamer">
+<h1>Preit83</h1>
+<p class="sub">German Kick streamer. Streams and videos in English.</p>
+<ul>
+<li><a class="link kick" rel="me noopener" href="https://kick.com/preit83"><strong>Watch live on Kick</strong><span>Streams and schedule</span></a></li>
+<li><a class="link" rel="me noopener" href="https://www.youtube.com/@Preit83"><strong>YouTube</strong><span>Highlights and clips</span></a></li>
+<li><a class="link" rel="me noopener" href="https://www.tiktok.com/@preit83"><strong>TikTok</strong><span>Short clips</span></a></li>
+<li><a class="link" rel="me noopener" href="https://www.instagram.com/preit83"><strong>Instagram</strong><span>Photos and behind the scenes</span></a></li>
+<li><a class="link" rel="me noopener" href="https://x.com/Preit83"><strong>X</strong><span>Updates and stream announcements</span></a></li>
+</ul>
+<h2 class="video-title">Latest video</h2>
+<div class="video"><iframe id="yt" title="Latest YouTube video by Preit83" src="https://www.youtube.com/embed/1flQw7qzd0o" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<script>
+// Shows the newest upload of this YouTube channel. Change the ID to switch channels.
+var CHANNEL_ID = "UCJl24Y69c-QZMnwlFwDyUJA";
+if (CHANNEL_ID.indexOf("UC") === 0) {
+  document.getElementById("yt").src = "https://www.youtube.com/embed/videoseries?list=UU" + CHANNEL_ID.slice(2);
+}
+</script>
+<footer>© Preit83. These are the official profiles.</footer>
+</main>
+</body>
+</html>
